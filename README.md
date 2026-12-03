@@ -1,104 +1,39 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Crimson+Pro&size=22&pause=1200&color=8B7355&center=true&vCenter=true&width=600&lines=hey%2C+i'm+samridhi+%F0%9F%8D%B5;i+build+things+that+didn't+exist+before.;pretty+girls+love+coding+%E2%9C%A8;i+can+fix+the+world+but+they+won't+give+me+the+source+code." alt="Typing SVG" />
-</div>
-
-<br>
-
-<div align="center">
-
-```
-✦ · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
-```
-
-</div>
-
-<br>
-
 <table align="center">
 <tr>
-<td width="55%" valign="top">
+<td width="60%" valign="top">
 
-### about me ˚ ༘ ♡
+### about me
 
-i'm a cs student at banasthali vidyapith who builds AI systems by day and writes little stories by night. i think making things — code, art, words — is the closest thing to magic.
+i'm a cs undergrad at banasthali vidyapith ('27). i build backend and ml infrastructure, like model serving, observability and job queues, plus the occasional ai app. by night i write little stories.
 
-currently obsessed with trying to make games. no big deal.
-
-<br>
-
-**i'm into →**
-- 🧠 deep learning & computer vision
-- 🎨 drawing, pixel art & creative coding
-- 📖 journaling & writing little things
-- 🌿 building stuff that actually matters
-
-<br>
+**currently**
+- building **[QueueForge](https://github.com/sssamridhi/QueueForge)**, a distributed job queue on redis streams. worker leases and lost-job recovery are next
+- final-year group project: **[Skull2Face](https://github.com/sssamridhi/skull2face)**, ai-assisted forensic face reconstruction from skull x-rays
+- learning to make games, starting with **[Elemental Dragons](https://github.com/sssamridhi/elemental-dragons)**, a canvas dragon that follows your cursor
 
 > *"code like a girl."*
 
 </td>
-<td width="45%" align="center" valign="top">
+<td width="40%" align="center" valign="top">
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="160" alt="black cat typing" />
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="160" alt="black cat typing on a laptop" />
 
-<br>
+<br><br>
 
-```
-╭──────────────────────╮
-│  she / her  ·  india  │
-│  b.tech cse '27       │
-│  ai · cv · webdev     │
-╰──────────────────────╯
-```
+<img src="https://skillicons.dev/icons?i=python,go,ts,js,fastapi,postgres,redis,mongodb,docker,prometheus,grafana,nextjs&perline=4" alt="python, go, typescript, javascript, fastapi, postgresql, redis, mongodb, docker, prometheus, grafana, next.js" />
 
 </td>
 </tr>
 </table>
 
-<br>
+### things i've built
 
-<div align="center">
+- **[ModelWatch](https://github.com/sssamridhi/ModelWatch)**: ml observability for a served model, with version tracking, drift detection, shadow scoring and a rehearsed rollback. *fastapi · mlflow · prometheus · grafana*
+- **[TraceLens](https://github.com/sssamridhi/tracelens)**: event ingestion, reliability metrics, alerting and opentelemetry tracing for your own services. *fastapi · postgresql · redis · grafana*
+- **[RepoDoctor](https://github.com/sssamridhi/repodoctor)**: a cli that scores a repo's health, from its tech stack to docker, ci and dependency issues. *go*
+- **[Hexframe](https://github.com/sssamridhi/hexframe)**: an ai creative studio for text-to-image generation, galleries and a three.js render viewer. *next.js · mongodb* · [live demo](https://hexframe.vercel.app)
 
-```
-✦ · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
-```
-
-</div>
-<br>
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=sssamridhi&theme=dark&hide_border=true&background=0d1117&ring=c4956a&fire=c4956a&currStreakLabel=c4956a&sideLabels=8B7355&dates=6b5b47&currStreakNum=e8d5b7&sideNums=e8d5b7" height="150"/>
-<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sssamridhi/sssamridhi/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sssamridhi/sssamridhi/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/sssamridhi/sssamridhi/output/github-contribution-grid-snake-dark.svg" width="80%"/>
-</picture>
-</div>
-<br>
-<div align="center">
-
-```
-✦ · · · · · · · · · · · · · · · · · · · · · · · · · · · · · ✦
-```
-
-</div>
-
-<br>
-
-<div align="center">
-
-*find me →* &nbsp;
-[`sssamridhi.04@gmail.com`](mailto:sssamridhi.04@gmail.com) &nbsp;·&nbsp;
-[`linkedin`](https://linkedin.com/in/sssamridhi) &nbsp;·&nbsp;
-[`instagram`](https://instagram.com/sssamridhi_) &nbsp;·&nbsp;
-[`github`](https://github.com/sssamridhi)
-
-<br>
-
-<img src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" width="80" alt="cute cat" />
-
-<br>
-
-*this girl knows code.* ✨
-
-</div>
+<p align="center">
+  <a href="mailto:sssamridhi.04@gmail.com">email</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/sssamridhi">linkedin</a>
+</p>
