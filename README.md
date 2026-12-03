@@ -1,26 +1,28 @@
 <table align="center">
 <tr>
-<td width="60%" valign="top">
+<td width="65%" valign="top">
 
 ### about me
 
-i'm a cs undergrad at banasthali vidyapith ('27). i build backend and ml infrastructure, like model serving, observability and job queues, plus the occasional ai app. by night i write little stories.
+i'm a cs undergrad, graduating in 2027. i like building the parts of software you don't see, and by night i write little stories.
 
-**currently**
-- building **[QueueForge](https://github.com/sssamridhi/QueueForge)**, a distributed job queue on redis streams. worker leases and lost-job recovery are next
-- final-year group project: **[Skull2Face](https://github.com/sssamridhi/skull2face)**, ai-assisted forensic face reconstruction from skull x-rays
-- learning to make games, starting with **[Elemental Dragons](https://github.com/sssamridhi/elemental-dragons)**, a canvas dragon that follows your cursor
-
-> *"code like a girl."*
+**what i like building**
+- backend systems: apis, job queues, retries and the quiet parts that keep things running
+- ml infrastructure: serving models and watching how they behave once they're live
+- observability: metrics, tracing and dashboards that tell you when something's off
+- ai apps, computer vision, and the occasional small game
 
 </td>
-<td width="40%" align="center" valign="top">
+<td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="160" alt="black cat typing on a laptop" />
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="200" alt="black cat typing on a laptop" />
 
-<br><br>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
-<img src="https://skillicons.dev/icons?i=python,go,ts,js,fastapi,postgres,redis,mongodb,docker,prometheus,grafana,nextjs&perline=4" alt="python, go, typescript, javascript, fastapi, postgresql, redis, mongodb, docker, prometheus, grafana, next.js" />
+<img src="https://skillicons.dev/icons?i=python,go,ts,js,fastapi,flask,nodejs,express,react,nextjs,tailwind,threejs,sklearn,postgres,mongodb,redis,docker,prometheus,grafana,githubactions&perline=20" height="34" alt="python, go, typescript, javascript, fastapi, flask, node.js, express, react, next.js, tailwind, three.js, scikit-learn, postgresql, mongodb, redis, docker, prometheus, grafana, github actions" />
 
 </td>
 </tr>
